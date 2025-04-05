@@ -1,0 +1,25 @@
+From: Roland Mas <roland.mas@entierement.net>
+Date: Tue, 7 Nov 2023 11:24:19 +0100
+Subject: Remove hatch-vcs
+
+---
+ pyproject.toml | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 1557af1..c2a3ba1 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,9 +1,10 @@
+ [build-system]
+-requires = ["hatchling", "hatch-vcs"]
++requires = ["hatchling"]
+ build-backend = "hatchling.build"
+ 
+ [tool.hatch.version]
+-source = "vcs"
++path = "docs/changes.rst"
++pattern = "^v(?P<version>[0-9.]+)$"
+ 
+ [project]
+ name = "referencing"
