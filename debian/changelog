@@ -1,3 +1,9 @@
+referencing (0.36.2-1+pexip25u1) pexip-trixie; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Wed, 04 Feb 2026 11:46:58 +0000
+
 referencing (0.36.2-1) unstable; urgency=medium
 
   * Team upload.
